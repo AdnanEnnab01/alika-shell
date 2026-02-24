@@ -43,108 +43,112 @@ namespace WinFormsWrapper
             // 
             // sidebarPanel
             // 
-            this.sidebarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(45)))), ((int)(((byte)(48)))));
+            this.sidebarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
             this.sidebarPanel.Controls.Add(this.btnYouTube);
             this.sidebarPanel.Controls.Add(this.btnGoogleSearch);
             this.sidebarPanel.Controls.Add(this.btnAlika);
             this.sidebarPanel.Controls.Add(this.btnHome);
-            this.sidebarPanel.Dock = System.Windows.Forms.DockStyle.Left;
+            this.sidebarPanel.Dock = System.Windows.Forms.DockStyle.Right;
             this.sidebarPanel.Location = new System.Drawing.Point(0, 0);
             this.sidebarPanel.Name = "sidebarPanel";
-            this.sidebarPanel.Padding = new System.Windows.Forms.Padding(10, 20, 10, 20);
-            this.sidebarPanel.Size = new System.Drawing.Size(220, 800);
+            this.sidebarPanel.Padding = new System.Windows.Forms.Padding(4, 20, 4, 20);
+            this.sidebarPanel.Size = new System.Drawing.Size(90, 800);
             this.sidebarPanel.TabIndex = 0;
             // 
             // btnYouTube
             // 
-            this.btnYouTube.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(65)))));
+            this.btnYouTube.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
             this.btnYouTube.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnYouTube.FlatAppearance.BorderSize = 0;
-            this.btnYouTube.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
-            this.btnYouTube.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
+            this.btnYouTube.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(170)))));
+            this.btnYouTube.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
             this.btnYouTube.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnYouTube.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnYouTube.ForeColor = System.Drawing.Color.White;
-            this.btnYouTube.Location = new System.Drawing.Point(10, 200);
-            this.btnYouTube.Margin = new System.Windows.Forms.Padding(0, 10, 0, 0);
+            this.btnYouTube.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.btnYouTube.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnYouTube.Location = new System.Drawing.Point(4, 200);
+            this.btnYouTube.Margin = new System.Windows.Forms.Padding(0, 15, 0, 0);
             this.btnYouTube.Name = "btnYouTube";
-            this.btnYouTube.Padding = new System.Windows.Forms.Padding(15, 12, 15, 12);
-            this.btnYouTube.Size = new System.Drawing.Size(200, 50);
+            this.btnYouTube.Padding = new System.Windows.Forms.Padding(4, 12, 4, 12);
+            this.btnYouTube.Size = new System.Drawing.Size(82, 60);
             this.btnYouTube.TabIndex = 3;
-            this.btnYouTube.Text = "YouTube";
-            this.btnYouTube.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnYouTube.Text = "";
+            this.btnYouTube.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnYouTube.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btnYouTube.UseVisualStyleBackColor = false;
             this.btnYouTube.Click += new System.EventHandler(this.BtnYouTube_Click);
             // 
             // btnGoogleSearch
             // 
-            this.btnGoogleSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(65)))));
+            this.btnGoogleSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
             this.btnGoogleSearch.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnGoogleSearch.FlatAppearance.BorderSize = 0;
-            this.btnGoogleSearch.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
-            this.btnGoogleSearch.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
+            this.btnGoogleSearch.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(170)))));
+            this.btnGoogleSearch.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
             this.btnGoogleSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGoogleSearch.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnGoogleSearch.ForeColor = System.Drawing.Color.White;
-            this.btnGoogleSearch.Location = new System.Drawing.Point(10, 150);
-            this.btnGoogleSearch.Margin = new System.Windows.Forms.Padding(0, 10, 0, 0);
+            this.btnGoogleSearch.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.btnGoogleSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(66)))), ((int)(((byte)(133)))), ((int)(((byte)(244)))));
+            this.btnGoogleSearch.Location = new System.Drawing.Point(4, 150);
+            this.btnGoogleSearch.Margin = new System.Windows.Forms.Padding(0, 15, 0, 0);
             this.btnGoogleSearch.Name = "btnGoogleSearch";
-            this.btnGoogleSearch.Padding = new System.Windows.Forms.Padding(15, 12, 15, 12);
-            this.btnGoogleSearch.Size = new System.Drawing.Size(200, 50);
+            this.btnGoogleSearch.Padding = new System.Windows.Forms.Padding(4, 12, 4, 12);
+            this.btnGoogleSearch.Size = new System.Drawing.Size(82, 60);
             this.btnGoogleSearch.TabIndex = 2;
-            this.btnGoogleSearch.Text = "Google Search";
-            this.btnGoogleSearch.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnGoogleSearch.Text = "";
+            this.btnGoogleSearch.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnGoogleSearch.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btnGoogleSearch.UseVisualStyleBackColor = false;
             this.btnGoogleSearch.Click += new System.EventHandler(this.BtnGoogleSearch_Click);
             // 
             // btnAlika
             // 
-            this.btnAlika.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(65)))));
+            this.btnAlika.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
             this.btnAlika.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnAlika.FlatAppearance.BorderSize = 0;
-            this.btnAlika.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
-            this.btnAlika.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(75)))));
+            this.btnAlika.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(170)))));
+            this.btnAlika.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
             this.btnAlika.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAlika.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnAlika.ForeColor = System.Drawing.Color.White;
-            this.btnAlika.Location = new System.Drawing.Point(10, 100);
-            this.btnAlika.Margin = new System.Windows.Forms.Padding(0, 10, 0, 0);
+            this.btnAlika.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(35)))));
+            this.btnAlika.Location = new System.Drawing.Point(4, 100);
+            this.btnAlika.Margin = new System.Windows.Forms.Padding(0, 15, 0, 0);
             this.btnAlika.Name = "btnAlika";
-            this.btnAlika.Padding = new System.Windows.Forms.Padding(15, 12, 15, 12);
-            this.btnAlika.Size = new System.Drawing.Size(200, 50);
+            this.btnAlika.Padding = new System.Windows.Forms.Padding(4, 12, 4, 12);
+            this.btnAlika.Size = new System.Drawing.Size(82, 60);
             this.btnAlika.TabIndex = 1;
-            this.btnAlika.Text = "Alika";
-            this.btnAlika.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnAlika.Text = "";
+            this.btnAlika.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnAlika.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btnAlika.UseVisualStyleBackColor = false;
             this.btnAlika.Click += new System.EventHandler(this.BtnAlika_Click);
             // 
             // btnHome
             // 
-            this.btnHome.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnHome.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
             this.btnHome.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnHome.FlatAppearance.BorderSize = 0;
-            this.btnHome.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(102)))), ((int)(((byte)(184)))));
-            this.btnHome.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(102)))), ((int)(((byte)(184)))));
+            this.btnHome.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(170)))));
+            this.btnHome.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
             this.btnHome.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnHome.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnHome.ForeColor = System.Drawing.Color.White;
-            this.btnHome.Location = new System.Drawing.Point(10, 20);
-            this.btnHome.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
+            this.btnHome.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.btnHome.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnHome.Location = new System.Drawing.Point(4, 20);
+            this.btnHome.Margin = new System.Windows.Forms.Padding(0, 0, 0, 15);
             this.btnHome.Name = "btnHome";
-            this.btnHome.Padding = new System.Windows.Forms.Padding(15, 12, 15, 12);
-            this.btnHome.Size = new System.Drawing.Size(200, 50);
+            this.btnHome.Padding = new System.Windows.Forms.Padding(4, 10, 4, 10);
+            this.btnHome.Size = new System.Drawing.Size(82, 60);
             this.btnHome.TabIndex = 0;
-            this.btnHome.Text = "Home";
-            this.btnHome.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnHome.Text = "";
+            this.btnHome.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnHome.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btnHome.UseVisualStyleBackColor = false;
             this.btnHome.Click += new System.EventHandler(this.BtnHome_Click);
             // 
             // contentPanel
             // 
             this.contentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.contentPanel.Location = new System.Drawing.Point(220, 0);
+            this.contentPanel.Location = new System.Drawing.Point(0, 0);
             this.contentPanel.Name = "contentPanel";
-            this.contentPanel.Size = new System.Drawing.Size(1180, 800);
+            this.contentPanel.Size = new System.Drawing.Size(1310, 800);
             this.contentPanel.TabIndex = 1;
             // 
             // MainForm
@@ -154,6 +158,7 @@ namespace WinFormsWrapper
             this.ClientSize = new System.Drawing.Size(1400, 800);
             this.Controls.Add(this.contentPanel);
             this.Controls.Add(this.sidebarPanel);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.MinimumSize = new System.Drawing.Size(800, 600);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
