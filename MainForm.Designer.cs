@@ -33,6 +33,7 @@ namespace WinFormsWrapper
         private void InitializeComponent()
         {
             this.sidebarPanel = new System.Windows.Forms.Panel();
+            this.btnLinkedIn = new System.Windows.Forms.Button();
             this.btnYouTube = new System.Windows.Forms.Button();
             this.btnGoogleSearch = new System.Windows.Forms.Button();
             this.btnAlika = new System.Windows.Forms.Button();
@@ -44,6 +45,7 @@ namespace WinFormsWrapper
             // sidebarPanel
             // 
             this.sidebarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
+            this.sidebarPanel.Controls.Add(this.btnLinkedIn);
             this.sidebarPanel.Controls.Add(this.btnYouTube);
             this.sidebarPanel.Controls.Add(this.btnGoogleSearch);
             this.sidebarPanel.Controls.Add(this.btnAlika);
@@ -54,6 +56,28 @@ namespace WinFormsWrapper
             this.sidebarPanel.Padding = new System.Windows.Forms.Padding(4, 20, 4, 20);
             this.sidebarPanel.Size = new System.Drawing.Size(90, 800);
             this.sidebarPanel.TabIndex = 0;
+            // 
+            // btnLinkedIn
+            // 
+            this.btnLinkedIn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(178)))), ((int)(((byte)(188)))));
+            this.btnLinkedIn.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnLinkedIn.FlatAppearance.BorderSize = 0;
+            this.btnLinkedIn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(140)))), ((int)(((byte)(160)))), ((int)(((byte)(170)))));
+            this.btnLinkedIn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
+            this.btnLinkedIn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLinkedIn.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.btnLinkedIn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(119)))), ((int)(((byte)(181)))));
+            this.btnLinkedIn.Location = new System.Drawing.Point(4, 260);
+            this.btnLinkedIn.Margin = new System.Windows.Forms.Padding(0, 15, 0, 0);
+            this.btnLinkedIn.Name = "btnLinkedIn";
+            this.btnLinkedIn.Padding = new System.Windows.Forms.Padding(4, 12, 4, 12);
+            this.btnLinkedIn.Size = new System.Drawing.Size(82, 60);
+            this.btnLinkedIn.TabIndex = 4;
+            this.btnLinkedIn.Text = "";
+            this.btnLinkedIn.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnLinkedIn.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btnLinkedIn.UseVisualStyleBackColor = false;
+            this.btnLinkedIn.Click += new System.EventHandler(this.BtnLinkedIn_Click);
             // 
             // btnYouTube
             // 
@@ -177,5 +201,6 @@ namespace WinFormsWrapper
         private System.Windows.Forms.Button btnAlika;
         private System.Windows.Forms.Button btnGoogleSearch;
         private System.Windows.Forms.Button btnYouTube;
+        private System.Windows.Forms.Button btnLinkedIn;
     }
 }

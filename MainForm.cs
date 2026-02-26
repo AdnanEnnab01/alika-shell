@@ -18,6 +18,7 @@ namespace WinFormsWrapper
         private const string AlikaUrl = "https://alikaholding.com/";
         private const string GoogleSearchUrl = "https://www.google.com/";
         private const string YouTubeUrl = "https://www.youtube.com/";
+        private const string LinkedInUrl = "https://www.linkedin.com/company/alika-holding-group/posts/?feedView=all";
 
         public MainForm()
         {
@@ -178,6 +179,7 @@ namespace WinFormsWrapper
                 int youtubePadding = 6; // 3px padding on each side for YouTube (keep current size)
                 int alikaPadding = 8; // 4px padding on each side for Alika logo
                 int homePadding = 12; // 6px padding on each side for Home icon
+                int linkedinPadding = 28; // 14px padding on each side for LinkedIn logo (same as Google - smaller size)
                 
                 // Load Home icon
                 string homeImagePath = Path.Combine(resourcesPath, "home.png");
@@ -254,6 +256,36 @@ namespace WinFormsWrapper
                 {
                     System.Diagnostics.Debug.WriteLine($"YouTube image not found at: {youtubeImagePath}");
                 }
+
+                // Load LinkedIn logo (try multiple extensions)
+                string[] linkedinExtensions = { ".png", ".jpg", ".jpeg" };
+                string? linkedinImagePath = null;
+                foreach (string ext in linkedinExtensions)
+                {
+                    string testPath = Path.Combine(resourcesPath, "linkedin" + ext);
+                    if (File.Exists(testPath))
+                    {
+                        linkedinImagePath = testPath;
+                        break;
+                    }
+                }
+                
+                if (linkedinImagePath != null && File.Exists(linkedinImagePath))
+                {
+                    using (var originalImg = Image.FromFile(linkedinImagePath))
+                    {
+                        int linkedinMaxWidth = btnLinkedIn.Width - linkedinPadding;
+                        int linkedinMaxHeight = btnLinkedIn.Height - linkedinPadding;
+                        btnLinkedIn.Image = ResizeImage(originalImg, linkedinMaxWidth, linkedinMaxHeight);
+                    }
+                    btnLinkedIn.ImageAlign = ContentAlignment.MiddleCenter;
+                    btnLinkedIn.Text = "";
+                    btnLinkedIn.TextImageRelation = TextImageRelation.Overlay;
+                }
+                else
+                {
+                    System.Diagnostics.Debug.WriteLine($"LinkedIn image not found. Checked extensions: {string.Join(", ", linkedinExtensions)}");
+                }
             }
             catch (Exception ex)
             {
@@ -319,6 +351,11 @@ namespace WinFormsWrapper
             await NavigateToUrl(YouTubeUrl, btnYouTube);
         }
 
+        private async void BtnLinkedIn_Click(object sender, EventArgs e)
+        {
+            await NavigateToUrl(LinkedInUrl, btnLinkedIn);
+        }
+
         private async System.Threading.Tasks.Task NavigateToUrl(string url, Button button)
         {
             if (webViewManager == null || webView == null)
@@ -349,6 +386,7 @@ namespace WinFormsWrapper
             ResetButtonStyle(btnAlika);
             ResetButtonStyle(btnGoogleSearch);
             ResetButtonStyle(btnYouTube);
+            ResetButtonStyle(btnLinkedIn);
 
             // Set active button style based on which button it is
             if (button == btnHome)
@@ -376,6 +414,13 @@ namespace WinFormsWrapper
             {
                 button.BackColor = Color.FromArgb(159, 178, 188);
                 button.ForeColor = Color.FromArgb(220, 38, 38);
+                button.FlatAppearance.MouseOverBackColor = Color.FromArgb(175, 190, 200);
+                button.FlatAppearance.MouseDownBackColor = Color.FromArgb(140, 160, 170);
+            }
+            else if (button == btnLinkedIn)
+            {
+                button.BackColor = Color.FromArgb(159, 178, 188);
+                button.ForeColor = Color.FromArgb(0, 119, 181);
                 button.FlatAppearance.MouseOverBackColor = Color.FromArgb(175, 190, 200);
                 button.FlatAppearance.MouseDownBackColor = Color.FromArgb(140, 160, 170);
             }
@@ -409,6 +454,12 @@ namespace WinFormsWrapper
             else if (button == btnYouTube)
             {
                 button.ForeColor = Color.FromArgb(220, 38, 38);
+                button.FlatAppearance.MouseOverBackColor = Color.FromArgb(175, 190, 200);
+                button.FlatAppearance.MouseDownBackColor = Color.FromArgb(140, 160, 170);
+            }
+            else if (button == btnLinkedIn)
+            {
+                button.ForeColor = Color.FromArgb(0, 119, 181);
                 button.FlatAppearance.MouseOverBackColor = Color.FromArgb(175, 190, 200);
                 button.FlatAppearance.MouseDownBackColor = Color.FromArgb(140, 160, 170);
             }
